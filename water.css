@@ -53,3 +53,8 @@ footer{border-top:1px solid #efd5b333;border-bottom:0;color:#bfd1df;font-size:.9
  article:nth-of-type(even)>a{order:0}h2{font-size:2.1rem}h3{margin:.4em 0}
  #play{padding-top:2.4rem} footer nav{justify-content:start;font-size:.91rem}
 }
+.duel{display:grid;grid-template-columns:min(36vw,370px) 1fr;align-items:center;gap:8%;padding:4.5rem 3% 6rem;border-top:1px solid #edc48655}
+.duel video{background:#061d2d;aspect-ratio:9/16}
+.duel p{margin:0 auto 1.25rem}
+.duel a{color:var(--gold)}
+@media(max-width:660px){.duel{display:flex;flex-direction:column-reverse;gap:1.8rem;align-items:start;padding:3.2rem 0}.duel video{width:min(100%,22rem);align-self:center}}
