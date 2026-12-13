@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://echojfree.github.io/wakeblade-site/sitemap.xml

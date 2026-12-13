@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+:root{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#ecf3f3;background:#071527;--gold:#f4ce8c;--muted:#b7c8d6;color-scheme:dark}
+body,h1,h2,h3,figure,p{margin:0}
+body{background:radial-gradient(ellipse 60% 36% at 70% 12%,#45334399,transparent),linear-gradient(#111e31,#061424 64%,#101d30)}
+a{color:inherit;text-underline-offset:.3em}
+a:hover{color:#ffdb95}
+a:focus-visible,video:focus-visible{outline:3px solid #f1cf83;outline-offset:6px}
+header,main,footer{max-width:1230px;width:90%;margin:auto}
+header,footer,nav,.brand,.links{display:flex;align-items:center;gap:1.45rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;border-bottom:1px solid #efd5b333;padding:1.4rem 0}
+nav a,header a{text-decoration:none}
+nav{font-size:.94rem}
+.brand{color:var(--gold);font:600 1.1rem Georgia,"Songti SC",serif;letter-spacing:.17em;gap:.85rem}
+.brand img{width:44px;height:44px;border-radius:12px}
+.hero{position:relative;display:grid;grid-template-columns:1fr 43%;gap:3%;align-items:center;padding:clamp(1.7rem,4vw,3.6rem) 0 clamp(2.6rem,5vw,5rem)}
+.hero img{display:block;width:100%;height:auto;border:1px solid #f3d19288;box-shadow:0 1.1rem 5rem #050c1885,0 0 0 6px #142033,0 0 0 7px #efb37044;transform:rotate(1.5deg)}
+.kicker{color:var(--gold);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.kicker:before{display:inline-block;content:"";width:2em;vertical-align:middle;margin-right:1em;border-top:1px solid}
+h1,h2,h3{font-family:Georgia,"Songti SC","STSong","SimSun",serif;font-weight:500;text-wrap:balance;color:#ffebc3;line-height:1.06}
+h1{font-size:clamp(4rem,7.7vw,6.75rem);letter-spacing:-.054em;margin:.31em 0}
+h1:lang(zh-Hans){letter-spacing:.1em;font-size:clamp(4.5rem,8.5vw,7.1rem)}
+h2{font-size:clamp(2.2rem,4.5vw,4.1rem);margin:1.5rem 0 2rem;line-height:1.2}
+h3{font-size:clamp(1.7rem,3.1vw,2.8rem);line-height:1.2;margin:.6em 0}
+p{color:var(--muted);line-height:1.78;font-size:1.065rem;text-wrap:pretty}
+.copy p{max-width:32em;padding-right:1.5em}
+.copy .lead{color:#fff5e5;font-family:Georgia,"Songti SC",serif;font-size:clamp(1.55rem,2.6vw,2.7rem);line-height:1.28;margin-bottom:.58em;padding:0}
+small{display:block;color:var(--muted);font-size:.83rem;line-height:1.7}
+.links{margin:2em 0 1.15em}
+.cta{padding:.93em 1.36em;display:inline-block;background:#f3d093;color:#1b2635;text-decoration:none;font-size:1rem;font-weight:700;border-radius:4px;box-shadow:0 4px 22px #121421}
+.cta:hover{background:#ffdfa5;color:#121822}
+.cta span{padding-left:.9em}
+#play{border-top:1px solid #e3cb9b42;padding:3.6rem 0 1rem}
+article{display:grid;grid-template-columns:57% 1fr;gap:5%;align-items:center;margin:2.5rem 0 4.8rem}
+article:nth-of-type(even){grid-template-columns:1fr 57%}
+article:nth-of-type(even)>a{order:1}
+article img,video{width:100%;height:auto;display:block;border:1px solid #8aa3b655;border-radius:6px;box-shadow:0 12px 33px #02091b7a}
+.tag{font:italic 1.25rem Georgia,serif;color:var(--gold)}
+.film{padding:0 0 4rem}.film p{margin-top:.9rem;font-size:.94rem}
+footer{border-top:1px solid #efd5b333;border-bottom:0;color:#bfd1df;font-size:.92rem;padding-bottom:3.2rem}
+@media(max-width:810px){
+ .hero{grid-template-columns:1fr 38%;gap:5%}
+ header,footer,nav{gap:1rem} .copy p{padding-right:0}
+ h1{font-size:clamp(3rem,7.5vw,4.2rem)} .hero p,article p{font-size:1rem}
+ .links{margin:1.55em 0 1em;gap:1em}
+}
+@media(max-width:660px){
+ header{padding:1rem 0;gap:.9rem}nav{width:100%;justify-content:space-between}
+ .hero{display:flex;flex-direction:column;align-items:start;gap:2.6rem;padding-bottom:2.5rem}
+ .hero img{width:min(93%,25rem);align-self:center;transform:none}
+ h1{font-size:clamp(3rem,14.5vw,5rem)}h1:lang(zh-Hans){font-size:4rem}
+ .copy .lead{font-size:1.55rem}.kicker{font-size:.73rem}.cta{padding:.86em 1.04em}
+ article,article:nth-of-type(even){display:flex;flex-direction:column;gap:1.4rem;margin:1.6rem 0 3.2rem;align-items:stretch}
+ article:nth-of-type(even)>a{order:0}h2{font-size:2.1rem}h3{margin:.4em 0}
+ #play{padding-top:2.4rem} footer nav{justify-content:start;font-size:.91rem}
+}
