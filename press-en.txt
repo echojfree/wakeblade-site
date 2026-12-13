@@ -1,0 +1,18 @@
+WAKEBLADE  /  汐刃
+Action adventure for iPhone and iPad
+English and Simplified Chinese · Free · No ads, in-app purchases or account
+
+Two friends can duel with just one copy of Wakeblade. One hosts a room in the app. The other scans the code on the same Wi-Fi and joins in a browser. Each player has their own screen and 300 HP. Landing hits charges Leap. When a golden koi rises above you, look for the red ring. Do you dash now or wait until the last moment?
+
+On your own, carry a letter across six seas as Axi, a white fox. Dash twice in different directions. Your two footprints and your next step form a triangle on the water. Wait for an enemy to enter, then tap Recall. Enemies inside take 50% more damage in the story. Beyond the 24 offline stages, ride a koi along six river courses and race the ghost of your best run.
+
+Details for coverage
+· Requires iOS 16 or iPadOS 16 or later. The iPhone game plays in landscape.
+· Duels require two devices on the same Wi-Fi with local connections allowed. The guest needs a WebGL 2 browser.
+· The portrait clip shows two synchronized views of one duel. Each player uses a separate device. Both videos use scripted inputs in the game engine with the game's music and sound effects. Screenshots are from the iOS Simulator. Key art is a separate 3D render.
+· Please credit the game and its creator when covering Wakeblade. © 2026 song wenzhuang.
+
+Website  https://echojfree.github.io/wakeblade-site/
+Duel clip  https://echojfree.github.io/wakeblade-site/#duel
+Press kit  https://echojfree.github.io/wakeblade-site/press-en.html
+Support  https://echojfree.github.io/wakeblade-site/support-en.html

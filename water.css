@@ -58,3 +58,21 @@ footer{border-top:1px solid #efd5b333;border-bottom:0;color:#bfd1df;font-size:.9
 .duel p{margin:0 auto 1.25rem}
 .duel a{color:var(--gold)}
 @media(max-width:660px){.duel{display:flex;flex-direction:column-reverse;gap:1.8rem;align-items:start;padding:3.2rem 0}.duel video{width:min(100%,22rem);align-self:center}}
+.get{text-align:center;margin:-2rem 0 4rem}.get .cta{color:#102032}
+.press section{padding:3.5rem 0;border-bottom:1px solid #e7c68445}
+.press .intro{display:grid;grid-template-columns:1fr 49%;gap:5%;align-items:center}
+.press .intro h1,.press .intro h1:lang(zh-Hans){font-size:clamp(3rem,5.4vw,5rem);line-height:1.13;letter-spacing:-.02em}
+.press img{width:100%;height:auto;display:block;border:1px solid #e2b77388}
+.pressart{box-shadow:0 1.25rem 3rem #020916a8}.press p{max-width:50em}
+.press h2{font-size:clamp(2rem,3.1vw,3.7rem);margin:0 0 1.25rem}
+.pressgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem;margin:1.6rem 0 .35rem}
+.pressgrid a{display:block;color:var(--gold);text-decoration:none;line-height:1.55}
+.pressgrid a:hover,.press .links a:hover{text-decoration:underline}
+.pressgrid img{margin:0 auto .85rem}.pressgrid small{margin:.45rem 0 0}
+.downloads a{padding:1.2rem 1.4rem;border:1px solid #edcc9455;background:#15334a66}
+.press .links a:not(.cta){color:#fad595}
+@media(max-width:770px){
+ .press .intro,.pressgrid{display:flex;flex-direction:column;gap:1.35rem;align-items:stretch}
+ .press section{padding:2.5rem 0}.press .intro h1,.press .intro h1:lang(zh-Hans){font-size:clamp(2rem,10vw,3.4rem)}
+ .press .links{gap:1rem 1.25rem}
+}

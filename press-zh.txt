@@ -1,0 +1,18 @@
+汐刃  /  WAKEBLADE
+动作冒险 · iPhone 和 iPad · 简体中文及英语
+免费 · 无广告 · 无内购 · 无需账号
+
+同一 Wi-Fi 下，一人开房，朋友扫码就能用浏览器加入。双方各有 300 点生命，各自在自己的屏幕上出招。命中对手能攒满「扶摇」。金鲤跃起时，红圈会提前标出落点。你会立刻闪身，还是等到最后一刻？
+
+一个人也能玩。白狐阿汐带着一封信踏过六片海。朝两个方向闪身，两个足印和阿汐围成一个三角。等敌人走进来，一记「归潮」沿金线斩回起点。主线里，围在其中的敌人多受五成伤害。24 个离线关卡之外，还有六条金鲤水道，能与自己最快一局的残影竞速。
+
+游戏和画面
+· 支持 iOS 16 或 iPadOS 16 及以上系统。iPhone 版自动横屏。
+· 双人对战需两台可互访的设备接入同一 Wi-Fi。房主用 App 开房。访客扫码后通过支持 WebGL 2 的浏览器加入。
+· 竖版短片同步展示同一局的两个视角。玩家各用一台设备。横版预告和竖版短片均为游戏引擎脚本演示，音乐与音效来自游戏。商店截图来自 iOS 模拟器。海报为独立三维渲染。
+· 在介绍《汐刃》时请保留作品名和来源。署名 © 2026 song wenzhuang。
+
+官网  https://echojfree.github.io/wakeblade-site/zh.html
+对战短片  https://echojfree.github.io/wakeblade-site/zh.html#duel
+媒体资料  https://echojfree.github.io/wakeblade-site/press.html
+玩家支持  https://echojfree.github.io/wakeblade-site/support.html
