@@ -16,3 +16,4 @@ Website  https://echojfree.github.io/wakeblade-site/
 Duel clip  https://echojfree.github.io/wakeblade-site/#duel
 Press kit  https://echojfree.github.io/wakeblade-site/press-en.html
 Support  https://echojfree.github.io/wakeblade-site/support-en.html
+App Store  https://apps.apple.com/app/id6846758124
