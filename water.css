@@ -71,6 +71,8 @@ footer{border-top:1px solid #efd5b333;border-bottom:0;color:#bfd1df;font-size:.9
 .pressgrid img{margin:0 auto .85rem}.pressgrid small{margin:.45rem 0 0}
 .downloads a{padding:1.2rem 1.4rem;border:1px solid #edcc9455;background:#15334a66}
 .press .links a:not(.cta){color:#fad595}
+.more-games{padding:1.6rem 0 2rem;justify-content:center;row-gap:1rem;color:#d6dfec}
+.more-games a:first-child{color:var(--gold);font-weight:600}
 @media(max-width:770px){
  .press .intro,.pressgrid{display:flex;flex-direction:column;gap:1.35rem;align-items:stretch}
  .press section{padding:2.5rem 0}.press .intro h1,.press .intro h1:lang(zh-Hans){font-size:clamp(2rem,10vw,3.4rem)}
