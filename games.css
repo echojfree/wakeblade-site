@@ -25,4 +25,5 @@ a:focus-visible{outline:3px solid var(--tint);outline-offset:5px}
 .get:hover{color:#0c151e;background:white}
 .get span{margin-left:.5em}
 footer{font-size:.88rem;border-top:1px solid #fff2;margin:4rem 0 2rem;padding:1.2rem 0}
+footer a{display:inline-block;color:#f6cd96;font-weight:600;padding:.7rem 0}
 @media(max-width:945px){body{max-width:40rem;width:89%}main{grid-template-columns:1fr;gap:3.6rem}h2{font-size:2.5rem}.actions a{padding-block:.85em}}
